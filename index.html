@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogos Escolares Integrados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Página inicial">
+        <span class="brand-mark">JEI</span>
+        <span>Jogos Escolares Integrados</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#inicio">Início</a>
+        <a href="#modalidades">Modalidades</a>
+        <a href="#tabela">Tabela</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <span class="eyebrow">Competições escolares</span>
+        <h1>Jogos Escolares<br>Integrados</h1>
+        <p>Bem-vindo aos Jogos Escolares Integrados! Aqui você encontrará informações sobre as modalidades esportivas, tabelas de jogos e formas de contato.</p>
+        <a class="button" href="#modalidades">Conheça as modalidades</a>
+      </div>
+    </section>
+
+    <section class="section" id="modalidades">
+      <div class="container">
+        <h2>Modalidades</h2>
+        <div class="cards">
+          <article class="card"><span class="card-number">01</span><h3>Futsal</h3><p>Competição masculina e feminina por equipes.</p></article>
+          <article class="card"><span class="card-number">02</span><h3>Handebol</h3><p>Jogos rápidos, com trabalho em equipe e estratégia.</p></article>
+          <article class="card"><span class="card-number">03</span><h3>Vôlei</h3><p>Provas em categorias que valorizam participação e habilidade.</p></article>
+          <article class="card"><span class="card-number">04</span><h3>Xadrez</h3><p>Modalidade de raciocínio, concentração e planejamento.</p></article>
+          <article class="card"><span class="card-number">05</span><h3>Atletismo</h3><p>Corridas e provas que celebram velocidade e resistência.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="tabela">
+      <div class="container">
+        <h2>Tabela</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Partida</th><th>Data</th><th>Equipes</th><th>Resultado</th></tr></thead>
+            <tbody>
+              <tr><td>01</td><td>Em breve</td><td>Equipe A × Equipe B</td><td>—</td></tr>
+              <tr><td>02</td><td>Em breve</td><td>Equipe C × Equipe D</td><td>—</td></tr>
+              <tr><td>03</td><td>Em breve</td><td>Equipe E × Equipe F</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container">
+        <h2>Contato</h2>
+        <form class="contact-form">
+          <label>Nome<input type="text" name="nome" placeholder="Seu nome" required></label>
+          <label>E-mail<input type="email" name="email" placeholder="seu@email.com" required></label>
+          <label class="full">Mensagem<textarea name="mensagem" placeholder="Digite sua mensagem" required></textarea></label>
+          <button class="button full" type="submit">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Jogos Escolares Integrados</footer>
+  <script src="script.js"></script>
+</body>
+</html>
